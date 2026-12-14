@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-365-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-131-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-366-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-132-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-212-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-22-red?style=flat-square)
 
@@ -21,6 +21,7 @@
 | 0007 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 Medium | `Java` | Sep 19, 2026 |
 | 0011 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/submissions/2136378113/) | 🟡 Medium | `chooseatype` | Sep 9, 2026 |
 | 0011 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | `Java` | Sep 9, 2026 |
+| 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | 🟢 Easy | `Java` | Dec 15, 2026 |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | `chooseatype` | Sep 10, 2026 |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/submissions/2137445137/) | 🟡 Medium | `Java` | Sep 10, 2026 |
 | 0016 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | 🟡 Medium | `Java` | Sep 10, 2026 |
@@ -378,4 +379,4 @@
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/?envType=daily-question&envId=2026-09-02) | 🟢 Easy | `chooseatype` | Sep 2, 2026 |
 
 ---
-*Last updated: Thu, 26 Nov 2026 22:27:56 GMT*
+*Last updated: Mon, 14 Dec 2026 20:58:45 GMT*
