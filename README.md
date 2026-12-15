@@ -4,9 +4,9 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-369-blue?style=flat-square)
+![Total](https://img.shields.io/badge/Total-370-blue?style=flat-square)
 ![Easy](https://img.shields.io/badge/Easy-135-brightgreen?style=flat-square)
-![Medium](https://img.shields.io/badge/Medium-212-yellow?style=flat-square)
+![Medium](https://img.shields.io/badge/Medium-213-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-22-red?style=flat-square)
 
 | # | Problem | Difficulty | Language | Solved |
@@ -125,6 +125,7 @@
 | 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/2137326458/) | 🟡 Medium | `Java` | Sep 10, 2026 |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | 🟡 Medium | `chooseatype` | Oct 24, 2026 |
 | 0173 | [-](https://leetcode.com/problems/binary-search-tree-iterator/submissions/) | 🟢 Easy | `java` | Oct 24, 2026 |
+| 0187 | [Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | 🟡 Medium | `chooseatype` | Dec 16, 2026 |
 | 0190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | `Java` | Oct 10, 2026 |
 | 0190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | `chooseatype` | Oct 10, 2026 |
 | 0191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | `chooseatype` | Oct 10, 2026 |
@@ -382,4 +383,4 @@
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/?envType=daily-question&envId=2026-09-02) | 🟢 Easy | `chooseatype` | Sep 2, 2026 |
 
 ---
-*Last updated: Tue, 15 Dec 2026 13:41:53 GMT*
+*Last updated: Tue, 15 Dec 2026 19:16:46 GMT*
