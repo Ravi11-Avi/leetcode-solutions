@@ -1,9 +1,9 @@
 // ═══════════════════════════════════════════════════════
 //  Problem  : 1992. Find All Groups of Farmland
-//  URL      : https://leetcode.com/problems/find-all-groups-of-farmland/
+//  URL      : https://leetcode.com/problems/find-all-groups-of-farmland/submissions/2217690402/?envType=daily-question&envId=2026-12-15
 //  Difficulty : Medium
 //  Language : chooseatype
-//  Solved   : August 27, 2026
+//  Solved   : December 15, 2026
 // ═══════════════════════════════════════════════════════
 
 class Solution {
