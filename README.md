@@ -4,8 +4,8 @@
 
 ## 📊 Progress
 
-![Total](https://img.shields.io/badge/Total-378-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-142-brightgreen?style=flat-square)
+![Total](https://img.shields.io/badge/Total-379-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-143-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-214-yellow?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-22-red?style=flat-square)
 
@@ -190,6 +190,7 @@
 | 0392 | [0](https://leetcode.com/problems/is-subsequence/submissions/2191244095/) | 🟢 Easy | `unknown` | Nov 9, 2026 |
 | 0403 | [Frog Jump](https://leetcode.com/problems/frog-jump/) | 🔴 Hard | `chooseatype` | Aug 11, 2026 |
 | 0409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | 🟢 Easy | `chooseatype` | Nov 19, 2026 |
+| 0412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | 🟢 Easy | `Java` | Dec 20, 2026 |
 | 0417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | 🟡 Medium | `chooseatype` | Sep 8, 2026 |
 | 0424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 🟡 Medium | `Java` | Sep 14, 2026 |
 | 0424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 🟡 Medium | `chooseatype` | Sep 14, 2026 |
@@ -391,4 +392,4 @@
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/?envType=daily-question&envId=2026-09-02) | 🟢 Easy | `chooseatype` | Sep 2, 2026 |
 
 ---
-*Last updated: Sun, 20 Dec 2026 00:41:59 GMT*
+*Last updated: Sun, 20 Dec 2026 00:49:26 GMT*
