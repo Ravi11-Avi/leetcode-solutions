@@ -1,0 +1,16 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 2185. Counting Words With a Given Prefix
+//  URL      : https://leetcode.com/problems/counting-words-with-a-given-prefix/
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 20, 2026
+// ═══════════════════════════════════════════════════════
+
+class Solution {
+    public int prefixCount(String[] words, String pref) {
+        int c= 0;
+        for(String ss :words)if(ss.startsWith(pref))c++;
+        return c ;
+        
+    }
+}
