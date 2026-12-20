@@ -4,8 +4,8 @@
 //  Difficulty : Medium
 //  Language : Java
 //  Runtime  : 0 ms
-//  Memory   : 41.8 MB
-//  Solved   : October 11, 2026
+//  Memory   : 41.3 MB
+//  Solved   : December 20, 2026
 // ═══════════════════════════════════════════════════════
 
 class Solution {
