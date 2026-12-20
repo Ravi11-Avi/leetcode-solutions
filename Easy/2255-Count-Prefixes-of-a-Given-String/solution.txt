@@ -1,0 +1,25 @@
+// ═══════════════════════════════════════════════════════
+//  Problem  : 2255. Count Prefixes of a Given String
+//  URL      : https://leetcode.com/problems/count-prefixes-of-a-given-string/
+//  Difficulty : Easy
+//  Language : chooseatype
+//  Solved   : December 20, 2026
+// ═══════════════════════════════════════════════════════
+
+class Solution {
+    public int countPrefixes(String[] words, String s) {
+        StringBuilder sb =  new StringBuilder();
+    
+        int i =0;
+        for(String ss : words){
+            sb.append(ss);
+            i++;
+            if (sb.length() == s.length()){
+                if(sb.toString().equals(s))return i;
+            }
+        }
+
+        return 0;
+
+    }
+}
