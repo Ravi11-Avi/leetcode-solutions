@@ -8,18 +8,9 @@
 
 class Solution {
     public int countPrefixes(String[] words, String s) {
-        StringBuilder sb =  new StringBuilder();
     
         int i =0;
-        for(String ss : words){
-            sb.append(ss);
-            i++;
-            if (sb.length() == s.length()){
-                if(sb.toString().equals(s))return i;
-            }
-        }
-
-        return 0;
-
+        for(String ss : words) if (s.startsWith(ss))i++;
+        return i;
     }
 }
